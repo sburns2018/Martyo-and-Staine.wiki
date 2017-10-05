@@ -1,0 +1,1 @@
+Welcome to the objective best game ever made in the history of not only mankind, but the universe as well. Nothing can top this. Nothing can beat this. You are nothing compared to this game. You will die, but this game will live on. It will live forever.
